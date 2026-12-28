@@ -10,4 +10,4 @@ tzdata==2026.3
 # mss grabs the primary display cheaply on Windows; Pillow resizes and
 # JPEG-encodes the frame before it goes out over /ws/screens/{pc_name}.
 mss==10.2.0
-Pillow==12.3.0
+Pillow==13.0.0
